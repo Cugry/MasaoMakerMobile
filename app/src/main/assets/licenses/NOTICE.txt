@@ -1,0 +1,23 @@
+Phase 7 import libraries (unmodified upstream distributions)
+
+jsoup 1.23.2 — Copyright (c) 2009–2026 Jonathan Hedley. MIT.
+https://github.com/jhy/jsoup/tree/jsoup-1.23.2
+License: jsoup-MIT.txt
+
+Mozilla Rhino 1.9.0 — Mozilla Foundation and contributors. MPL 2.0.
+Used only as a grammar parser, without source execution. No Rhino source files were modified.
+Corresponding Source Code is available from the original publisher:
+https://repo.maven.apache.org/maven2/org/mozilla/rhino/1.9.0/rhino-1.9.0-sources.jar
+https://github.com/mozilla/rhino
+License: rhino-MPL-2.0.txt
+
+OkHttp 4.12.0 — Square, Inc. and contributors. Apache 2.0.
+https://github.com/square/okhttp/tree/parent-4.12.0
+Okio 3.6.0 — Square, Inc. and contributors. Apache 2.0.
+https://github.com/square/okio
+Android core library desugaring 2.1.5 — Android Open Source Project. Apache 2.0.
+https://github.com/google/desugar_jdk_libs
+License: Apache-2.0.txt
+OkHttp's public suffix data notice: okhttp-publicsuffix-NOTICE.txt
+
+These licenses do not extend to downloaded third-party Masao works, assets or scripts.

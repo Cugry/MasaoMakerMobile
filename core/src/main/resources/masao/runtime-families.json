@@ -1,0 +1,3092 @@
+{
+  "version": 1,
+  "parameters": [
+    {
+      "key": "stage_max",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 789
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "stage_kaishi",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 793
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "jibun_left_shoki",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 786
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "score_1up_1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 796
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "score_1up_2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 798
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "stage_select",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 70
+        },
+        {
+          "path": "mc_canvas-master/Sources_v28/MasaoConstruction.js",
+          "line": 92
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "url1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 559
+        },
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 2415
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "url2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 556
+        },
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 2412
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "url3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 557
+        },
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 2413
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "url4",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 558
+        },
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 2414
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "dokan_mode",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 834
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "game_speed",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/GlobalFunctions.js",
+          "line": 181
+        },
+        {
+          "path": "mc_canvas-master/Sources_v28/MasaoConstruction.js",
+          "line": 32
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "variable_sleep_time",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "sleep_time_visible",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "pause_switch",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "time_max",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 661
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "scroll_mode",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 934
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "scroll_mode_s",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 931
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "scroll_mode_t",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 932
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "scroll_mode_f",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 933
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "scroll_area",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "view_move_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "suberuyuka_hkf",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 807
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "clear_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "easy_mode",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "j_tail_type",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 800
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "j_tail_hf",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 802
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "j_fire_mkf",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 810
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "grenade_type",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 805
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "j_tokugi",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "j_fire_equip",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "j_fire_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "j_enemy_press",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "j_add_tokugi",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "j_add_tokugi2",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "j_add_tokugi3",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "j_add_tokugi4",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "dengeki_mkf",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 813
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "yachamo_kf",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 816
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "airms_kf",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 819
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "mizutaro_attack",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "poppie_attack",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "mariri_attack",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "chikorin_attack",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "taiking_attack",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "kuragesso_attack",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "boss_type",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 828
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "boss2_type",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 830
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "boss3_type",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 832
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "boss_destroy_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "boss_hp_max",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "j_tail_ap_boss",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "boss_name",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "boss2_name",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "boss3_name",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "ugokuyuka1_type",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 822
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "ugokuyuka2_type",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 824
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "ugokuyuka3_type",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 826
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "firebar1_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "firebar2_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "dossunsun_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "coin1_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "coin3_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "dokan1_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "dokan2_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "dokan3_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "dokan4_type",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "door_score",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 840
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto1_name",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto1-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto1-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto1-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto2_name",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto2-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto2-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto2-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto3_name",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto3-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto3-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto3-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto4_name",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto4-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto4-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "hitokoto4-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/drawGamescreen.js",
+          "line": 511
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_name",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 838
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu5-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu5-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu5-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu8-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu8-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu8-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_serifu1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/IdouGamen.js",
+          "line": 351
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_serifu2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/IdouGamen.js",
+          "line": 381
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_serifu3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/IdouGamen.js",
+          "line": 383
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_serifu4",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/IdouGamen.js",
+          "line": 384
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_serifu5",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/IdouGamen.js",
+          "line": 398
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_serifu6",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/IdouGamen.js",
+          "line": 409
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_name1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 842
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_name2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 843
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_name3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 844
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_name4",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 845
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_name5",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 846
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_name6",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 847
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_name7",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 848
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_name8",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 849
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_name9",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 850
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_teika1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 853
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_teika2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 853
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_teika3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 853
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_teika4",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 853
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_teika5",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 853
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_teika6",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 853
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_teika7",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 853
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_teika8",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 853
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "shop_item_teika9",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 853
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "fs_name",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu7-1",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu7-2",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu7-3",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "fs_serifu1",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "fs_item_name1",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "fs_item_name2",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "fs_item_name3",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "fs_serifu2",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key1_on_name",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key1_on-1",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key1_on-2",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key1_on-3",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key1_on-4",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key1_on-5",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key1_on-6",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key1_on-7",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key1_on-8",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key1_on-9",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key1_on-10",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "key1_on_count",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key2_on_name",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key2_on-1",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key2_on-2",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key2_on-3",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key2_on-4",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key2_on-5",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key2_on-6",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key2_on-7",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key2_on-8",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key2_on-9",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_key2_on-10",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "key2_on_count",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_grenade_shop_name",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_grenade_shop-1",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_grenade_shop-2",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_grenade_shop-3",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_grenade_shop-4",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_grenade_shop-5",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "serifu_grenade_shop-6",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "grenade_shop_score",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_mapchip",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_haikei",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_haikei2",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_haikei3",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_haikei4",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_title",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MasaoConstruction.js",
+          "line": 86
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "filename_ending",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MasaoConstruction.js",
+          "line": 88
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "filename_gameover",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MasaoConstruction.js",
+          "line": 90
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "filename_pattern",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/GameGraphics.js",
+          "line": 54
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "filename_chizu",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MasaoConstruction.js",
+          "line": 97
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "filename_second_haikei",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_second_haikei2",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_second_haikei3",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_second_haikei4",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "score_v",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 662
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "moji_score",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 775
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "moji_highscore",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 776
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "moji_time",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 777
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "moji_jet",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 779
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "moji_grenade",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 780
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "moji_left",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 781
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "moji_size",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 783
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "now_loading",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "backcolor_red",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 665
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "backcolor_green",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 666
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "backcolor_blue",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 667
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "backcolor_red_s",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 675
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "backcolor_green_s",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 676
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "backcolor_blue_s",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 677
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "backcolor_red_t",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 685
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "backcolor_green_t",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 686
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "backcolor_blue_t",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 687
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "backcolor_red_f",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 695
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "backcolor_green_f",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 696
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "backcolor_blue_f",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 697
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "kaishi_red",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 705
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "kaishi_green",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 706
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "kaishi_blue",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 707
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "scorecolor_red",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 715
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "scorecolor_green",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 716
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "scorecolor_blue",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 717
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "grenade_red1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 725
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "grenade_green1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 726
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "grenade_blue1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 727
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "grenade_red2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 735
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "grenade_green2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 736
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "grenade_blue2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 737
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "mizunohadou_red",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 765
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "mizunohadou_green",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 766
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "mizunohadou_blue",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 767
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "firebar_red1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 745
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "firebar_green1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 746
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "firebar_blue1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 747
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "firebar_red2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 755
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "firebar_green2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 756
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "firebar_blue2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 757
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "layer_mode",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "gazou_scroll",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "gazou_scroll_speed_x",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "gazou_scroll_speed_y",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "gazou_scroll_x",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "gazou_scroll_y",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "mcs_haikei_visible",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "control_parts_visible",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "second_gazou_visible",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "second_gazou_scroll",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "second_gazou_scroll_speed_x",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "second_gazou_scroll_speed_y",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "second_gazou_scroll_x",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "second_gazou_scroll_y",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "second_gazou_priority",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "water_visible",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "water_clear_switch",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "water_clear_level",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "se_switch",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "se_filename",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_start",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_gameover",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_clear",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_coin",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_get",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_item",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_jump",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_sjump",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_kiki",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_fumu",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_tobasu",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_fireball",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_jet",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_miss",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_block",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_mizu",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_dengeki",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_happa",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_hinoko",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_mizudeppo",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_bomb",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_dosun",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_grounder",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_kaiole",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_senkuuza",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_dokan",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_se_chizugamen",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "fx_bgm_switch",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "fx_bgm_loop",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_fx_bgm_stage1",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_fx_bgm_stage2",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_fx_bgm_stage3",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_fx_bgm_stage4",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_fx_bgm_boss",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_fx_bgm_title",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_fx_bgm_ending",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "filename_fx_bgm_chizu",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "audio_se_switch_wave",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "audio_se_switch_mp3",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "audio_se_switch_ogg",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "audio_bgm_switch_wave",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "audio_bgm_switch_mp3",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "audio_bgm_switch_ogg",
+      "FX": "Supported",
+      "V28": "Unsupported",
+      "evidence": [],
+      "reason": "No consumer in the complete supplied V28 source; FX catalog item is preserved but unavailable for new V28 configuration"
+    },
+    {
+      "key": "mes1_name",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 836
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu1-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu1-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu1-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu2-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu2-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu2-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "mes2_name",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 837
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu3-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu3-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu3-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu4-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu4-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu4-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "setumei_name",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 839
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu9-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu9-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu9-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "setumei_menu1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/IdouGamen.js",
+          "line": 436
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "setumei_menu2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/IdouGamen.js",
+          "line": 437
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "setumei_menu3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/IdouGamen.js",
+          "line": 438
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "setumei_menu4",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/IdouGamen.js",
+          "line": 439
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu10-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu10-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu10-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu11-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu11-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu11-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu12-1",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu12-2",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    },
+    {
+      "key": "serifu12-3",
+      "FX": "Supported",
+      "V28": "Supported",
+      "evidence": [
+        {
+          "path": "mc_canvas-master/Sources_v28/MainProgram.js",
+          "line": 262
+        }
+      ],
+      "reason": "V28 parameter consumer in the supplied source"
+    }
+  ],
+  "v28PlacementCodes": [
+    42,
+    43,
+    45,
+    47,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122
+  ],
+  "v28CreationParameters": {
+    "time_max": "200",
+    "scroll_mode": "1",
+    "score_v": "1",
+    "j_tail_type": "1",
+    "j_tail_hf": "1",
+    "j_fire_mkf": "1",
+    "grenade_type": "1",
+    "suberuyuka_hkf": "1",
+    "dengeki_mkf": "1",
+    "yachamo_kf": "1",
+    "airms_kf": "1",
+    "ugokuyuka1_type": "1",
+    "ugokuyuka2_type": "1",
+    "ugokuyuka3_type": "1",
+    "boss_type": "1",
+    "boss2_type": "1",
+    "boss3_type": "1",
+    "dokan_mode": "1",
+    "hitokoto1_name": "浩二",
+    "hitokoto1-1": "今日は、いい天気だなあ、なんてね。",
+    "hitokoto1-2": "プレイ画面でも、こんなセリフを、",
+    "hitokoto1-3": "入れられるように、なったんだ。",
+    "hitokoto2_name": "お姫様",
+    "hitokoto2-1": "ついに、ここまで来ましたね。",
+    "hitokoto2-2": "ゆうきの証、ミレニアム人面星が、",
+    "hitokoto2-3": "あなたを、待っていますよ。",
+    "hitokoto3_name": "ザトシ",
+    "hitokoto3-1": "オレは、世界一になる男だ。",
+    "hitokoto3-2": "ぜったい、なってやるーー。",
+    "hitokoto3-3": "0",
+    "hitokoto4_name": "クリス",
+    "hitokoto4-1": "あたし、クリス。ペットのピカチーが、",
+    "hitokoto4-2": "どこかに行っちゃったの。",
+    "hitokoto4-3": "こまったわね、ぐすん。",
+    "backcolor_red": "0",
+    "backcolor_green": "255",
+    "backcolor_blue": "255",
+    "scorecolor_red": "0",
+    "scorecolor_green": "0",
+    "scorecolor_blue": "255",
+    "grenade_red1": "255",
+    "grenade_green1": "255",
+    "grenade_blue1": "255",
+    "grenade_red2": "255",
+    "grenade_green2": "255",
+    "grenade_blue2": "0",
+    "mizunohadou_red": "0",
+    "mizunohadou_green": "32",
+    "mizunohadou_blue": "255",
+    "firebar_red1": "255",
+    "firebar_green1": "0",
+    "firebar_blue1": "0",
+    "firebar_red2": "255",
+    "firebar_green2": "192",
+    "firebar_blue2": "0",
+    "moji_score": "SCORE",
+    "moji_highscore": "HIGHSCORE",
+    "moji_time": "TIME",
+    "moji_jet": "JET",
+    "moji_grenade": "GRENADE",
+    "moji_left": "LEFT",
+    "moji_size": "14",
+    "filename_title": "title.gif",
+    "filename_ending": "ending.gif",
+    "filename_gameover": "gameover.gif",
+    "filename_pattern": "pattern.gif",
+    "game_speed": "70",
+    "stage_max": "1",
+    "stage_kaishi": "1",
+    "stage_select": "1"
+  },
+  "source": "mc_canvas-master/Sources_v28, Samples_v28/game01.html; FX Documents/_設定項目初期値.html",
+  "note": "Creation values come from the supplied V28 sample, not assumed FX runtime defaults. Unsupported imported values remain in private snapshots."
+}

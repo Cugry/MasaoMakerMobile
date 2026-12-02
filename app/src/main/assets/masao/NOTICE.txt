@@ -1,0 +1,16 @@
+まさおコンストラクション 標準素材・CanvasまさおRuntime
+原作者: 福田直人氏
+標準GIF全12種、CanvasMasao.js
+提供元: ユーザー提供 mc_canvas-master/Samples/ および Outputs/CanvasMasao.js
+https://github.com/Ryo-9399/mc_canvas
+
+プロジェクト所有者が2026-10-04に確認した原作者の「再頒布自由」の条件に従って使用。
+Phase 2の利用指示に従い必要Runtimeも同梱。
+元の画像とRuntimeを変更せず同梱。著作権は原作者等に帰属します。
+ユーザーImportの第三者素材・JavaScriptにこの条件を自動適用しません。
+詳細: プロジェクトの THIRD_PARTY_NOTICES.md
+
+v0.4.2: 標準効果音16種×WAV／MP3／Ogg（48ファイル）を原本のまま追加。
+提供元: Canvasまさお公式FX 1.00.0配布ZIP内 Samples/（2026-10-05取得）
+https://ryo-9399.github.io/mc_revo_1000.zip
+同じ標準素材の利用条件に従います。BGMは同梱していません。

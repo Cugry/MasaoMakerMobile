@@ -1,0 +1,3 @@
+# Keep audited bytes stable across checkouts, including original engines and reference fixtures.
+* -text
+
