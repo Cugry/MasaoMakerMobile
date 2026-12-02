@@ -160,5 +160,12 @@
   "app/src/main/assets/masao/tobasu.mp3": "c1008173bd3d98103fbe914dbcda58bcd02aa40a970ad8bbb7032625ac53e0f6",
   "app/src/main/assets/masao/tobasu.ogg": "2f189fd340f3a18aca471b4cf791c62bfb958e4259392a08d40ded29dc5116f8",
   "app/src/main/assets/masao/tobasu.wav": "1701552ceb77000f3b051bfe5b21d67bfbce67a07ac7e2a3374c7ffeab279381",
+  "docs/images/icon.png": "c4853f5bec097ef9a913bae94aec48266d704e812e7f139661de1adbc7729925",
+  "docs/images/parts.png": "897e53e425e47408686f62dda12de0b3941ff2b7310376e0dbec51f4ebbda998",
+  "docs/images/phone-editor.png": "f404cf14776ad523c3c15b0ca028f713c759bb5aa654be05fa2cafeff492c8ec",
+  "docs/images/settings.png": "a39c3a66a2513071d2f1ee14c05d66405d17dc4f5b2b2df88117661849447ab5",
+  "docs/images/tablet-editor.png": "5aa9003f502fa761da180b55142c8bca5681af1c4e8bc3b6e973dba1f4495a72",
+  "docs/images/test-play.png": "4d0dc1e6b45ee6398a8a17e2e96e3ec3329f2341c77d31e1382ff375586f4bc6",
+  "docs/images/trace.png": "e0a40c228eca056a26852f9c73e09555520dcb28628a692fd3711bf3d3378d1b",
   "gradle/wrapper/gradle-wrapper.jar": "81a82aaea5abcc8ff68b3dfcb58b3c3c429378efd98e7433460610fecd7ae45f"
 }

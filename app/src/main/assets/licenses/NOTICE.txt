@@ -1,3 +1,6 @@
+Masao Maker Mobile original contributions: CC0 1.0 Universal. See CC0-1.0.txt.
+Canvas Masao runtimes and standard assets retain their upstream terms and notices in masao/ and masao-v28/.
+
 Phase 7 import libraries (unmodified upstream distributions)
 
 jsoup 1.23.2 — Copyright (c) 2009–2026 Jonathan Hedley. MIT.
