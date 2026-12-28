@@ -7,7 +7,7 @@
 `mc_canvas-master/Outputs/CanvasMasao.js` を、変更せず `app/src/main/assets/masao/` に同梱します。
 提供元: https://github.com/Ryo-9399/mc_canvas
 
-まさおメーカーMobileで使用する公式素材は福田直人氏に権利が帰属します。
+まさおメーカーMobileで使用する公式素材は福田直人氏へ権利が帰属します。
 Canvasまさおのランタイムは上記プロジェクトの方針に準じます。
 
 ## 年越しカレンダーⅧ2026-2027
