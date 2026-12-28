@@ -4,6 +4,12 @@
 
 **Masao Maker Mobile** は、AndroidのスマートフォンやタブレットでCanvasまさおの作品を作る独立開発のネイティブエディタです。画面にパーツを置き、その場で遊び、ジャンプや死亡地点を確かめながらコースを調整できます。
 
+[画像付き操作ガイド](docs/guide.md)では、足場を置いて最初のコースを作るところから、テストプレイ、記録の見方、Web公開用の書き出しまで順に説明します。
+
+[![年越しカレンダーⅧ 2026–2027](docs/images/advent-banner8.png)](https://c94.masao.space/advent/)
+
+まさおメーカー Mobile は、[年越しカレンダーⅧ2026-2027](https://c94.masao.space/advent/) の12月29日参加作品です。
+
 ## APKダウンロード・インストール
 
 **v0.10.0 Public Preview** の配布先は以下のリリースページです。公開後、**Assets** にある `MasaoMakerMobile-v0.10.0.apk` を選んでください。同じ場所の `SHA256SUMS.txt` でダウンロードしたAPKを照合できます。[v0.10.0 のリリースページ](https://github.com/Cugry/MasaoMakerMobile/releases/tag/v0.10.0)
@@ -22,9 +28,13 @@
 
 | スマートフォンで配置 | パーツを選ぶ | Test Playで確認 |
 | --- | --- | --- |
-| <img src="docs/images/phone-editor.png" width="235" alt="雲とコインを配置したステージの編集画面"> | <img src="docs/images/parts.png" width="235" alt="絵と名前から地形やアイテムを選ぶパーツライブラリ"> | <img src="docs/images/test-play.png" width="235" alt="同じコースを画面の方向ボタンとジャンプボタンで遊ぶ様子"> |
+| <img src="docs/images/phone-editor.png" width="235" alt="雲とコインを配置したステージの編集画面"> | <img src="docs/images/parts.png" width="235" alt="絵と名前から地形やアイテムを選ぶパーツライブラリ"> | <img src="docs/images/test-play.png" width="235" alt="縦画面の十字キーとアクションボタンでゴールの星を目指す様子"> |
 
-掲載画面はAndroid 15の専用エミュレータで撮影しました。作品「雲の回廊」には公式標準素材を使っています。
+横画面では左手で十字キー、右手で「Z」「X」「跳ぶ」を操作できます。
+
+![横画面のTest Play。中央にゲーム、左に十字キー、右にアクションボタン](docs/images/test-play-landscape.png)
+
+掲載画面はAndroid 15の専用エミュレータで撮影しました。作例「雲の回廊」と「新しいステージ」には公式標準素材を使っています。
 
 ## 最初のステージを作る
 
@@ -32,7 +42,7 @@
 2. 下の「パーツ」から地形を選び、キャンバスをタップして足場を置きます。その上に「主人公」と「星（ゴール）」を配置します。指2本で移動・ズームできます。
 3. 「描く」「消す」「矩形」「塗る」「選択」で配置を調整します。Undo／Redo、ステージ切替、対応形式のレイヤー編集も使えます。
 4. 「その他」→「設定項目一覧」で作品のパラメータを変更します。FXの仕掛けは設定に応じて絵や可動範囲が変わります。パターン画像や背景画像の差し替えにも対応します。
-5. 「▶ Play」で作品を開始し、「停止」で編集に戻ります。条件を満たす足場では選んだ地点からのテストもできます。
+5. 「▶ Play」で作品を開始し、「停止」で編集に戻ります。FXでは条件を満たす足場の上を長押しして、その地点からテストすることもできます。
 
 ## FXとVersion 2.8
 
@@ -76,6 +86,8 @@ Windowsでは `gradlew.bat` を使います。Android計測テストは空の専
 ## ライセンス
 
 まさおメーカー Mobileの独自開発部分はCC0 1.0 Universalに基づき公開されています。個人・商用を問わず、自由に利用、改変、再頒布できます。独自部分の作者への許可申請・報告・クレジット表記は不要です。無保証に関する条件を含む正式全文を収録しています。SPDX識別子は `CC0-1.0` です。[LICENSE](LICENSE)・[Creative Commons公式](https://creativecommons.org/publicdomain/zero/1.0/)
+
+年越しカレンダーのバナーは主催者の配布画像です。[配布元・利用案内](https://c94.masao.space/advent/)
 
 同梱のCanvasまさおFX／Version 2.8 Runtime、福田直人氏の標準画像・効果音、それらを用いた図柄、Gradle Wrapperおよび外部ライブラリには、それぞれの利用条件が適用されます。既存の帰属表示、ライセンス本文、対応ソースの案内を同梱しています。[第三者ソフトウェア・素材の出典](THIRD_PARTY_NOTICES.md)
 

@@ -28,6 +28,28 @@ class TouchControlsDeviceTest {
         assertTrue("JavaScript response", done.await(5, TimeUnit.SECONDS))
         return MasaoAdapter.json.parseToJsonElement(MasaoAdapter.json.parseToJsonElement(result).jsonPrimitive.content)
     }
+    private fun assertControlLayout() {
+        val layout = eval("""(() => {
+            const key = code => document.querySelector('button[data-key="' + code + '"]').getBoundingClientRect();
+            const [left, right, up, down, z, x, jump] = [37, 39, 38, 40, 90, 88, 32].map(key);
+            const game = document.querySelector('#game canvas').getBoundingClientRect();
+            const directions = [left, right, up, down], actions = [z, x, jump];
+            return {
+                visible: [game, ...directions, ...actions].every(r =>
+                    r.width >= 24 && r.height >= 24 && r.left >= 0 && r.top >= 0 &&
+                    r.right <= innerWidth && r.bottom <= innerHeight),
+                cross: left.right <= up.left && up.right <= right.left &&
+                    up.bottom <= left.top && left.bottom <= down.top &&
+                    Math.abs(up.left - down.left) < 1 && Math.abs(left.top - right.top) < 1,
+                clear: innerWidth > innerHeight
+                    ? directions.every(r => r.right <= game.left) && actions.every(r => r.left >= game.right)
+                    : [...directions, ...actions].every(r => r.top >= game.bottom)
+            };
+        })()""").jsonObject
+        assertTrue("Game and controls are visible", layout.getValue("visible").jsonPrimitive.boolean)
+        assertTrue("Directional keys form a cross", layout.getValue("cross").jsonPrimitive.boolean)
+        assertTrue("Controls flank the game in landscape and sit below it in portrait", layout.getValue("clear").jsonPrimitive.boolean)
+    }
     private fun point(code: Int): Pair<Float, Float> {
         val rect = eval("(()=>{let r=document.querySelector('button[data-key=\"$code\"]').getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2,w:innerWidth}})()").jsonObject
         var result = 0f to 0f
@@ -73,6 +95,7 @@ class TouchControlsDeviceTest {
             rule.runOnUiThread { model.play() }
             rule.waitUntil(30_000) { model.state.value.runtime?.ready == true || model.state.value.runtime?.failures?.isNotEmpty() == true }
             assertTrue(model.state.value.runtime.toString(), model.state.value.runtime!!.ready)
+            assertControlLayout()
             eval("(()=>{window.touchControlEvents=[];['keydown','keyup'].forEach(type=>window.addEventListener(type,e=>touchControlEvents.push([e.keyCode,type,RuntimeInput.source])));return true})()")
             for (code in listOf(37, 39, 38, 40, 90, 88, 32)) {
                 val first = state(); val p = point(code); val down = SystemClock.uptimeMillis()

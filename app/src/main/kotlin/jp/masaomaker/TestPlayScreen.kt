@@ -1,5 +1,7 @@
 package jp.masaomaker
 
+import android.content.res.Configuration
+import android.view.ViewGroup.LayoutParams
 import android.webkit.WebView
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.*
@@ -8,6 +10,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.Lifecycle
@@ -55,7 +58,22 @@ import java.util.UUID
         }
     }
     BackHandler { model.stopPlay() }
-    Scaffold(topBar = { TopAppBar(title = { Text(state.start?.let { "Test from ${it.x},${it.y}" } ?: "Test Play") }, navigationIcon = {
+    val landscape = LocalConfiguration.current.orientation == Configuration.ORIENTATION_LANDSCAPE
+    val status = when {
+        state.ready -> "プレイ中 · 起動 ${state.launchMs}ms"
+        !state.preparing && state.plan == null && state.failures.isNotEmpty() -> "起動できませんでした"
+        else -> "起動中…"
+    }
+    Scaffold(topBar = { TopAppBar(
+        expandedHeight = if (landscape) 48.dp else TopAppBarDefaults.TopAppBarExpandedHeight,
+        title = {
+            Column {
+                Text(state.start?.let { "Test from ${it.x},${it.y}" } ?: "Test Play",
+                    style = if (landscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge,
+                    maxLines = 1)
+                if (landscape && !comparing) Text(status, style = MaterialTheme.typography.labelSmall, maxLines = 1)
+            }
+        }, navigationIcon = {
         TextButton(onClick = model::stopPlay) { Text("停止") }
     }, actions = {
         if (state.replay?.phase == ReplayPhase.Replaying || state.replay?.phase == ReplayPhase.Preparing)
@@ -66,7 +84,7 @@ import java.util.UUID
         if (state.replay == null || state.replay.phase == ReplayPhase.HandedOff) TextButton(onClick = model::restartPlay) { Text("再起動") }
     }) }) { padding ->
         Column(Modifier.fillMaxSize().padding(padding)) {
-            if(!comparing)Text(if (state.ready) "プレイ中 · 起動 ${state.launchMs}ms" else if (!state.preparing && state.plan == null && state.failures.isNotEmpty()) "起動できませんでした" else "起動中…", Modifier.padding(12.dp))
+            if (!landscape && !comparing) Text(status, Modifier.padding(12.dp))
             state.replay?.let { replay ->
                 val counterfactual = state.plan?.replay?.counterfactual != null
                 fun clock(ms: Long) = "%02d:%02d".format(ms / 60000, ms / 1000 % 60)
@@ -90,6 +108,8 @@ import java.util.UUID
             }
             state.plan?.let { plan -> key(plan) {
                 AndroidView(factory = { WebView(it).apply {
+                    // WebView can resolve viewport heights to zero with WRAP_CONTENT.
+                    layoutParams = LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT)
                     webView = this; model.attachTrace(plan, stream)
                     gateway.attach(this, plan, { value -> model.ingestTrace(plan, stream, value) }) { ready, ms, failure -> model.runtimeUpdate(plan, ready, ms, failure) }
                 } }, modifier = Modifier.fillMaxWidth().weight(1f), onRelease = { released ->
